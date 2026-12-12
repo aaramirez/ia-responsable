@@ -1,0 +1,28 @@
+# IA responsable
+
+> Sesgo, transparencia, derechos de autor, privacidad, regulación y gobierno de la IA: lo que toda organización que usa o construye IA necesita saber.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/ia-responsable/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/ia-responsable/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/ia-responsable/temario.md)
+
+## Parte 1 · Principios y riesgos
+
+- [01. Qué es la IA responsable](https://aaramirez.github.io/ia-responsable/01-que-es.md)
+- [02. Sesgo y equidad](https://aaramirez.github.io/ia-responsable/02-sesgo-y-equidad.md)
+- [03. Transparencia y explicabilidad](https://aaramirez.github.io/ia-responsable/03-transparencia.md)
+
+## Parte 2 · Datos y derechos
+
+- [04. Derechos de autor](https://aaramirez.github.io/ia-responsable/04-derechos-de-autor.md)
+- [05. Privacidad](https://aaramirez.github.io/ia-responsable/05-privacidad.md)
+
+## Parte 3 · Reglas y gobierno
+
+- [06. Regulación](https://aaramirez.github.io/ia-responsable/06-regulacion.md)
+- [07. Gobierno de la IA](https://aaramirez.github.io/ia-responsable/07-gobierno.md)
+- [08. Evaluación de impacto](https://aaramirez.github.io/ia-responsable/08-evaluacion-de-impacto.md)
